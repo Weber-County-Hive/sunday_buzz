@@ -3,6 +3,14 @@
 // tags: the search words shown as buttons on the front page (names, districts, places, topics). The search box also reads every issue page in full.
 const BUZZ_ISSUES = [
   {
+    num: "07",
+    date: "Nov. 8, 2026",
+    title: "The Sunday Buzz — Nov. 8, 2026",
+    summary: "Five stories from the public record: the Inland Port hearing checked against UIPA's own records, the HD-39 case file, how Utah's count and canvass work, the Build HUBS Act and housing costs, the HD-38 and HD-14 open seats, and the meetings and canvass dates coming up.",
+    link: "2026-11-08.html",
+    tags: ["Inland Port", "UIPA", "Unelected Power", "HD-39", "Ken Ivory", "Drew Howells", "book laws", "election results", "canvass", "recount", "SD-11", "housing", "Build HUBS", "HD-38", "HD-14", "Plain City", "HD-6", "Ogden RDA", "1781 Gibson Ave", "Wildcat Square", "West Weber", "data centers", "Weber County budget", "Interim Committee", "Candidates 2026"]
+  },
+  {
     num: "06",
     date: "Nov. 1, 2026",
     title: "The Sunday Buzz — Nov. 1, 2026",
