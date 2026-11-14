@@ -3,6 +3,14 @@
 // tags: the search words shown as buttons on the front page (names, districts, places, topics). The search box also reads every issue page in full.
 const BUZZ_ISSUES = [
   {
+    num: "08",
+    date: "Nov. 15, 2026",
+    title: "The Sunday Buzz — Nov. 15, 2026",
+    summary: "Five stories from the public record: Hope of Utah and the Renda nonprofits, the Hansel Valley water filing, Amendment B and Prop 4, the Utah GOP's postage permit, and the cost of staying in a home. Plus the new Who Gets a Say series, a 1926 school board election next to the Wildcat Square vote, every repo update, and the dates ahead.",
+    link: "2026-11-15.html",
+    tags: ["Hope of Utah", "Jamie Renda", "Path Forward Utah", "nonprofits", "state grants", "Hansel Valley", "Salt Wells Spring", "water rights", "data centers", "Amendment B", "Prop 4", "redistricting", "election results", "canvass", "Utah GOP", "State Indicia", "postage", "housing", "property taxes", "West Weber", "$7,500", "BlackPine", "West Haven", "21 South", "Ogden", "Wildcat Square", "1781 Gibson Ave", "Ogden School District", "school board", "From the Archive", "Who Gets a Say", "Holding Power", "Selling the Vote", "Lost Ideals", "The Fracture", "It Happened Before", "Judicial Confirmation", "judges", "Follow the Deed", "Great Salt Lake", "Dan Hemmert", "H.B. 507"]
+  },
+  {
     num: "07",
     date: "Nov. 8, 2026",
     title: "The Sunday Buzz — Nov. 8, 2026",
