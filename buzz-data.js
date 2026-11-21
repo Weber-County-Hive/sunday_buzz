@@ -3,6 +3,14 @@
 // tags: the search words shown as buttons on the front page (names, districts, places, topics). The search box also reads every issue page in full.
 const BUZZ_ISSUES = [
   {
+    num: "09",
+    date: "Nov. 22, 2026",
+    title: "The Sunday Buzz — Nov. 22, 2026",
+    summary: "Nine stories from the public record: Speaker Schultz and the Inland Port, the coming repeal of developer-created towns, gambling money in Utah campaigns, the Rubicon lawsuit, Wildcat Square, Pineview's flowing well, and the Who Gets a Say series. Plus the new Who Decides series, Echo Reservoir from 1926 to today, every repo update, and the dates ahead.",
+    link: "2026-11-22.html",
+    tags: ["Mike Schultz", "Inland Port", "UIPA", "Stratos", "West Weber", "S.B. 258", "preliminary municipalities", "H.B. 115", "repeal", "gambling", "Derek Brown", "Attorney General", "Rubicon", "Government in Court", "Wildcat Square", "Ogden RDA", "Pineview", "artesian well", "Who Gets a Say", "Holding Power", "Selling the Vote", "Ben McAdams", "Prop 4", "Who Decides", "caucus PACs", "courts", "MIDA", "records laws", "school book laws", "Weber County budget", "Ogden Valley City", "S.B. 20", "Clean Energy Charge", "Ivory Homes", "Overland", "school trust", "How We Found It", "Tactical Campaigns", "CIB", "State Indicia", "Echo Reservoir", "Weber River", "water", "From the Archive", "canvass", "Hansel Valley"]
+  },
+  {
     num: "08",
     date: "Nov. 15, 2026",
     title: "The Sunday Buzz — Nov. 15, 2026",

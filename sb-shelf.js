@@ -51,6 +51,11 @@ var HBX = {
       "callNumber": "SB 100.08",
       "slug": "2026-11-15",
       "name": "The Sunday Buzz, Issue 08 · Nov. 15, 2026"
+    },
+    {
+      "callNumber": "SB 100.09",
+      "slug": "2026-11-22",
+      "name": "The Sunday Buzz, Issue 09 · Nov. 22, 2026"
     }
   ],
   "shelves": {
