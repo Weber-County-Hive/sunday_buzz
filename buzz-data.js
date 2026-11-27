@@ -3,6 +3,14 @@
 // tags: the search words shown as buttons on the front page (names, districts, places, topics). The search box also reads every issue page in full.
 const BUZZ_ISSUES = [
   {
+    num: "10",
+    date: "Nov. 29, 2026",
+    title: "The Sunday Buzz — Nov. 29, 2026",
+    summary: "Six stories from the public record: the last three parts of Who Gets a Say (Lost Ideals, The Fracture, It Happened Before), the clean energy charge coming to Ogden power bills, the life of the Great Salt Lake, and free land then vs. affordable housing now. Plus the 2027 Legislature rosters, 13 new House profiles, the Utah Taxpayers' Association's 1926 bond-vote plan, every repo update, and the dates ahead.",
+    link: "2026-11-29.html",
+    tags: ["Who Gets a Say", "Lost Ideals", "The Fracture", "It Happened Before", "unaffiliated voters", "Spencer Cox", "Phil Lyman", "Clean Energy Charge", "Rocky Mountain Power", "opt out", "Ogden", "Great Salt Lake", "brine shrimp", "HTRZ", "S.B. 217", "Wayne Harper", "affordable housing", "2027 Legislature", "roster", "Utah House", "Utah Senate", "Mike Schultz", "Karianne Lisonbee", "Jordan Teuscher", "Jerry Stevenson", "Point of the Mountain", "H.B. 197", "H.B. 33", "political signs", "Selling the Vote", "Elevate Strategies", "Doers Network", "GRAMA appeals", "Weber Fire District", "Code of Ethics", "property taxes", "Utah Taxpayers Association", "Amendment B", "bond elections", "From the Archive", "H. H. Rolapp"]
+  },
+  {
     num: "09",
     date: "Nov. 22, 2026",
     title: "The Sunday Buzz — Nov. 22, 2026",
