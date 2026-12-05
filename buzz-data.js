@@ -3,6 +3,14 @@
 // tags: the search words shown as buttons on the front page (names, districts, places, topics). The search box also reads every issue page in full.
 const BUZZ_ISSUES = [
   {
+    num: "11",
+    date: "Dec. 6, 2026",
+    title: "The Sunday Buzz — Dec. 6, 2026",
+    summary: "Nine stories from the public record: Weber County’s 287(g) agreement with ICE, one book list’s path through Utah’s government, who gets paid to market a candidate, how campaigns find you, the county’s 2027 budget, the clean energy opt-in draft, Ogden Valley City’s $1.4 million assumption, S.B. 20’s telecom tax change, and $450 million in MIDA bonds. Plus the corrected Weber Housing Authority total, Weber County’s 1927 budget from the archive, and the dates ahead.",
+    link: "2026-12-06.html",
+    tags: ["287(g)", "ICE", "Weber County Sheriff", "immigration court", "Federal Immigration budget lines", "How immigration works", "RatedBooks.org", "school library books", "State School Board", "Ken Ivory", "H.B. 29", "Reagan Outdoor Advertising", "campaign marketing", "polling", "voter data", "texting", "Weber County budget", "2027 budget", "pay raises", "Clean Energy Charge", "H.B. 238", "opt out", "Carl Albrecht", "Evan Vickers", "Ogden Valley City", "feasibility study", "sales tax", "S.B. 20", "telecom tax", "Curtis Bramble", "MIDA", "Mountain Village", "bonds", "Weber Housing Authority", "Gage Froerer", "correction", "2027 bill files", "H.B. 115", "Powder Beach", "Huntsville", "From the Archive", "Amos Hammon", "Utah Taxpayers Association"]
+  },
+  {
     num: "10",
     date: "Nov. 29, 2026",
     title: "The Sunday Buzz — Nov. 29, 2026",
