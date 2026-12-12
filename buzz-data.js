@@ -3,6 +3,14 @@
 // tags: the search words shown as buttons on the front page (names, districts, places, topics). The search box also reads every issue page in full.
 const BUZZ_ISSUES = [
   {
+    num: "12",
+    date: "Dec. 13, 2026",
+    title: "The Sunday Buzz — Dec. 13, 2026",
+    summary: "Nine stories from the public record: who writes Utah’s campaign money rules and who picks its judges (Who Decides, Parts 1 and 2), the Commissioner and his wife on the Weber Housing Authority board, the Utah GOP’s nonprofit postage permit, who recruits candidates before the ballot, Powder Mountain’s rewritten agreement read page by page, Weber County’s redevelopment spending, the Weber Fire District hearings, and Comment vs. Record on visa overstays. Plus how DOE cleared the Great Salt Lake lithium plant, the Colorado River from the 1926 archive, and the dates ahead.",
+    link: "2026-12-13.html",
+    tags: ["Who Decides", "campaign finance", "caucus PACs", "judges", "Judicial Nominating Commission", "chief justice", "Weber Housing Authority", "Gage Froerer", "Gloria Froerer", "RESCOM", "Utah GOP", "State Party Indicia", "postage", "CMV PAC", "signature gathering", "Powder Mountain", "ZDA2026-05", "Summit Pass Road", "Spring Park Road", "Nordic Village", "Ogden Valley City", "Weber County RDA", "Weber Fire District", "visa overstay", "Great Salt Lake", "lithium", "Waterleaf", "Colorado River", "George Dern"]
+  },
+  {
     num: "11",
     date: "Dec. 6, 2026",
     title: "The Sunday Buzz — Dec. 6, 2026",
