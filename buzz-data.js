@@ -3,6 +3,14 @@
 // tags: the search words shown as buttons on the front page (names, districts, places, topics). The search box also reads every issue page in full.
 const BUZZ_ISSUES = [
   {
+    num: "13",
+    date: "Dec. 20, 2026",
+    title: "The Sunday Buzz — Dec. 20, 2026",
+    summary: "Six stories from the public record: who decides at MIDA and the Inland Port (Who Decides, Parts 3 and 4), Weber County’s “Federal Immigration” budget lines, the Wolf Creek water case, Harrisville’s bond petition, and who got Weber County’s pandemic relief money. Plus every repo update and the dates ahead.",
+    link: "2026-12-20.html",
+    tags: ["Who Decides", "MIDA", "Jerry Stevenson", "Inland Port", "UIPA", "correction", "287(g)", "ICE", "Federal Immigration budget lines", "Weber County budget", "Wolf Creek", "water", "legal defense fee", "Harrisville", "bond petition", "referendum", "ARPA", "pandemic relief", "Osprey Ranch", "sewer", "Powder Mountain", "plate readers", "Ogden alleys", "Accessibility and Disability Commission", "Encyclopedia"]
+  },
+  {
     num: "12",
     date: "Dec. 13, 2026",
     title: "The Sunday Buzz — Dec. 13, 2026",
