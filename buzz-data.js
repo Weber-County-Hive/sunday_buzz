@@ -3,6 +3,14 @@
 // tags: the search words shown as buttons on the front page (names, districts, places, topics). The search box also reads every issue page in full.
 const BUZZ_ISSUES = [
   {
+    num: "14",
+    date: "Dec. 27, 2026",
+    title: "The Sunday Buzz — Dec. 27, 2026",
+    summary: "Five stories from the public record: how long Utah should keep a record of where your car has been, High Desert Tech Park’s county vote, the bill to end preliminary municipalities, Beaver County’s Dec. 1 energy docket, and a Christmas truce for our own backyard. Plus free railroad land from the archive, what we corrected, every repo update and the dates ahead.",
+    link: "2026-12-27.html",
+    tags: ["plate readers", "Privacy Governing Board", "Ogden Police", "S.B. 34", "High Desert Tech Park", "Carbon County", "data centers", "H.B. 37", "preliminary municipalities", "Echo Canyon", "Willow", "Rex Shipp", "Beaver County", "Google", "Mineral Mountains", "Inland Port", "UIPA", "Hooper Crossing", "Stuart Adams", "West Weber highway", "Froerer", "Kier", "signature gathering", "health care money", "Christmas Truce", "Union Station", "corrections", "cartoon", "Encyclopedia"]
+  },
+  {
     num: "13",
     date: "Dec. 20, 2026",
     title: "The Sunday Buzz — Dec. 20, 2026",
